@@ -1,0 +1,35 @@
+# 🔹 Virtual Environment
+venv/
+env/
+
+# 🔹 Python Cache Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 🔹 Dataset (large files - do not upload)
+dataset/
+
+# 🔹 Trained Models
+*.h5
+
+# 🔹 Numpy Processed Files
+*.npy
+
+# 🔹 Logs
+*.log
+
+# 🔹 OS Files
+.DS_Store
+Thumbs.db
+
+# 🔹 VS Code Settings (optional)
+.vscode/
+
+# 🔹 Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# 🔹 Temporary files
+*.tmp
+*.temp

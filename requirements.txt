@@ -1,0 +1,7 @@
+tensorflow
+opencv-python
+numpy
+imutils
+matplotlib
+
+ 
